@@ -1,0 +1,16 @@
+body{
+    width: 1200px;
+    display: flex;
+    background-image: url('../img/gta_personagem_juntos.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: space-between;
+}
+
+.logo-gta .logo{
+    
+    display: flex;
+    background-position: center;
+    flex-direction: column-reverse;
+    align-items: center;
+}
