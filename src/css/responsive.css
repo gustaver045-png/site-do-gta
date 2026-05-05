@@ -1,0 +1,54 @@
+@media(max-width:625px){
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 400px;
+    width: 100vw;
+    margin-bottom: 60%;
+}
+
+.atributes-container{
+    gap: 120px;
+}
+
+.logo-rockestar{
+    display: none;
+}
+
+.gta-container{
+    display: flex;
+    margin-top: 700px;
+}
+}
+
+@media(min-width:626px) and (max-width:1200px){
+
+body{
+    width: 100vw;
+    height: 2000px;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.logo{
+    width:400px;
+}
+
+.logo-rockestar{
+    margin-top: 720px;
+    display: none;
+}
+
+.cartas{
+    width: 600px;
+    gap: 120px;
+    margin-left: 620px;
+}
+
+
+}
+
